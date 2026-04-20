@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react-swc';
 import svgr from 'vite-plugin-svgr';
 import { VitePWA } from 'vite-plugin-pwa';
 import { viteStaticCopy } from 'vite-plugin-static-copy';
+import tailwindcss from "@tailwindcss/vite";
+
 
 export default defineConfig(() => ({
   server: {
@@ -18,6 +20,7 @@ export default defineConfig(() => ({
   plugins: [
     svgr(),
     react(),
+    tailwindcss(),
     VitePWA({
       includeAssets: ['favicon.ico', 'apple-touch-icon-180x180.png'],
       workbox: {
